@@ -59,7 +59,6 @@ npm test        # regras (shared) + API
 npm run build   # shared → api → web
 ```
 
-O CI (`.github/workflows/ci.yml`) roda testes e build a cada push e PR.
 
 ## API
 
