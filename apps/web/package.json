@@ -1,0 +1,1 @@
+{"dependencies":{"@bingo/shared":"*","next":"^16.0.0","react":"^19.0.0","react-dom":"^19.0.0"},"devDependencies":{"@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","typescript":"^5.9.0"},"name":"@bingo/web","private":true,"scripts":{"build":"next build","dev":"next dev -p 3000","start":"next start -p 3000","typecheck":"tsc --noEmit"},"version":"0.1.0"}

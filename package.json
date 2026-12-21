@@ -1,0 +1,22 @@
+{
+  "description": "Sorteador de bingo para cartelas físicas (Next.js + Node.js)",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "bingo",
+  "private": true,
+  "scripts": {
+    "build": "npm run build -w @bingo/shared && npm run build -w @bingo/api && npm run build -w @bingo/web",
+    "dev": "npm run build -w @bingo/shared && concurrently -n api,web -c yellow,green \"npm run dev -w @bingo/api\" \"npm run dev -w @bingo/web\"",
+    "test": "npm run build -w @bingo/shared && npm run test -w @bingo/shared && npm run test -w @bingo/api",
+    "typecheck": "npm run build -w @bingo/shared && npm run typecheck -w @bingo/api && npm run typecheck -w @bingo/web"
+  },
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
