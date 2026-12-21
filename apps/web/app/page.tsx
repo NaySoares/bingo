@@ -162,6 +162,8 @@ export default function Home() {
       const found = await api<Session>(`/sessions/by-code/${encodeURIComponent(joinCode.trim().toUpperCase())}`);
       setSession(found);
       setRole("telao");
+      // Guarda o código na URL: reiniciar o navegador do telão volta ao sorteio.
+      window.history.replaceState(null, "", `?sala=${found.code}`);
     } catch (e) {
       setError((e as Error).message);
     } finally {
