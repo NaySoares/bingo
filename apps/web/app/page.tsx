@@ -212,7 +212,7 @@ export default function Home() {
         <section className="setup">
           <article className="panel setup-main">
             <h2>Começar um sorteio</h2>
-            <p>Sem login e sem máquina de pedras: escolha o tamanho do globo conforme as cartelas físicas da mesa. Depois é só sortear — o site registra cada pedra que sai.</p>
+            <p>Escolha o tamanho do globo conforme as cartelas físicas da mesa. Depois é só sortear — o site registra cada pedra que sai.</p>
             <div className="segmented" role="group" aria-label="Tamanho do globo">
               <button className={maxNumber === 75 ? "active" : ""} onClick={() => setMaxNumber(75)}>
                 75 bolas <span>B-I-N-G-O</span>
@@ -359,17 +359,6 @@ export default function Home() {
           </article>
         </section>
       )}
-
-      <footer className="footer">
-        <p>
-          Sorteador recreativo para cartelas físicas — sem dinheiro, apostas ou prêmios. Interface guiada pelos
-          princípios de Revenue-Centric Design de Richard (@richardrx), via{" "}
-          <a href="https://github.com/heliocosta-dev/revenue-centric-design" target="_blank" rel="noreferrer">
-            heliocosta-dev/revenue-centric-design
-          </a>
-          .
-        </p>
-      </footer>
     </main>
   );
 }
